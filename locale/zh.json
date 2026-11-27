@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "投稿前检查",
+    "description": "上传 B 站前本地检查视频、响度、封面、标题、简介和标签，给出 PASS / WARN / FAIL 和修改建议。",
+    "detail": "docs/DETAIL.md"
+  }
+}

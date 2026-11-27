@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Video preflight",
+    "description": "Check a local video, loudness, cover, title, description and tags before uploading to Bilibili, with PASS / WARN / FAIL and fix hints.",
+    "detail": "docs/DETAIL.md"
+  }
+}

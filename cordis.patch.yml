@@ -1,0 +1,4 @@
+- insert:
+    - id: video-preflight
+      name: '@local/video-preflight'
+      config: {}

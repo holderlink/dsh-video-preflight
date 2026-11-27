@@ -1,0 +1,27 @@
+{
+  "name": "@local/video-preflight",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local Bilibili upload preflight for DSH: video, audio, loudness, cover, title, description and tags",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "vendor/preflight.py",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
